@@ -1,6 +1,6 @@
-# Ahmed Abdelmageed — Portfolio (`https://asmpro7.github.io/`)
+# Ahmed Abdelmageed | Portfolio (`https://asmpro7.github.io/`)
 
-Personal academic & software engineering portfolio for **Ahmed Abdelmageed** — Medical Researcher, Data Analyst, and Python & R Developer at the Faculty of Medicine, Mansoura University.
+Personal academic & software engineering portfolio for **Ahmed Abdelmageed**, Medical Researcher, Data Analyst, and Python & R Developer at the Faculty of Medicine, Mansoura University.
 
 - **Live Site:** https://asmpro7.github.io/
 - **ResearchGate:** https://www.researchgate.net/profile/Ahmed-Abdelmageed-5/

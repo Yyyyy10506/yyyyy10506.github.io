@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Portfolio UI Engine — Shared Rendering, Filtering, BibTeX & Theme Controls
+   Portfolio UI Engine | Shared Rendering, Filtering, BibTeX & Theme Controls
    ========================================================================== */
 
 (function () {
@@ -55,7 +55,7 @@
       document.execCommand("copy");
       showToast(label || "Copied to clipboard");
     } catch (_) {
-      showToast("Copy failed — please copy manually");
+      showToast("Copy failed, please copy manually");
     }
     document.body.removeChild(ta);
   }

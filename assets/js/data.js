@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Verified Portfolio Dataset — Ahmed Abdelmageed
+   Verified Portfolio Dataset | Ahmed Abdelmageed
    Sources: ResearchGate (Ahmed-Abdelmageed-5), ORCID (0009-0002-7902-690X),
             LinkedIn (Profile.pdf), Google Scholar (tn4N5H8AAAAJ),
             GitHub (asmpro7), OpenAlex, PubMed/EuropePMC, CRAN
@@ -17,9 +17,9 @@ window.PORTFOLIO_DATA = {
     website: "https://asmpro7.github.io/",
     avatar: "https://avatars.githubusercontent.com/u/114514662?v=4",
     shortBio:
-      "MBBS candidate at Mansoura University (2022–2027), IHME Global Burden of Disease Collaborator, and Clinical Researcher at Negida Corporation. I conduct evidence synthesis in neurology and medical education—and build open-source R packages (metagroup, MetaDose), a Zotero plugin (Provenance), a figure composer (Figora), and scholarly web tools (Byline).",
+      "MBBS candidate at Mansoura University (2022–2027), IHME Global Burden of Disease Collaborator, and Clinical Researcher at Negida Corporation. I conduct evidence synthesis in neurology and medical education, and build open-source R packages (metagroup, MetaDose), a Zotero plugin (Provenance), a figure composer (Figora), and scholarly web tools (Byline).",
     extendedBio:
-      "I am a medical student and clinical researcher at the Faculty of Medicine, Mansoura University, Egypt, an Institute for Health Metrics and Evaluation (IHME) GBD Collaborator, and a Clinical Researcher at Negida Corporation. Trained in computational neuroscience through Neuromatch (2025), my academic work centers on systematic reviews, dose-response meta-regression, Parkinson's disease, ALS, multiple sclerosis, cardio-oncology epidemiology, and medical student well-being. Alongside research, I build practical software for scientists—including CRAN R packages (metagroup, MetaDose), a local plagiarism and citation checker plugin for Zotero (Provenance), a multi-panel manuscript figure composer (Figora), and scholarly web tools (Byline).",
+      "I am a medical student and clinical researcher at the Faculty of Medicine, Mansoura University, Egypt, an Institute for Health Metrics and Evaluation (IHME) GBD Collaborator, and a Clinical Researcher at Negida Corporation. Trained in computational neuroscience through Neuromatch (2025), my academic work centers on systematic reviews, dose-response meta-regression, Parkinson's disease, ALS, multiple sclerosis, cardio-oncology epidemiology, and medical student well-being. Alongside research, I build practical software for scientists, including CRAN R packages (metagroup, MetaDose), a local plagiarism and citation checker plugin for Zotero (Provenance), a multi-panel manuscript figure composer (Figora), and scholarly web tools (Byline).",
     links: {
       researchgate: "https://www.researchgate.net/profile/Ahmed-Abdelmageed-5/",
       orcid: "https://orcid.org/0009-0002-7902-690X",
@@ -655,7 +655,7 @@ window.PORTFOLIO_DATA = {
       stars: 0,
       badges: ["Zotero Plugin", "Zotero 7–10"],
       description:
-        "A single Zotero plugin that compares drafts (.txt, .md, .tex, .docx) or Zotero items locally against PDFs in your library—flagging verbatim matches, near-paraphrases, and uncited overlaps with exportable PDF/CSV similarity reports.",
+        "A single Zotero plugin that compares drafts (.txt, .md, .tex, .docx) or Zotero items locally against PDFs in your library, flagging verbatim matches, near-paraphrases, and uncited overlaps with exportable PDF/CSV similarity reports.",
       installCmd: null,
       repoUrl: "https://github.com/asmpro7/provenance",
       liveUrl: "https://zoteroplugins.org/p/provenance",
@@ -694,7 +694,7 @@ window.PORTFOLIO_DATA = {
       stars: 0,
       badges: ["Next.js 15 + React 19", "Live Web App"],
       description:
-        "Paste any DOI to merge Crossref, OpenAlex, and DataCite metadata—highlighting selected authors, toggling full affiliations and journal logos, and exporting publication or 1200×630 social cards.",
+        "Paste any DOI to merge Crossref, OpenAlex, and DataCite metadata, highlighting selected authors, toggling full affiliations and journal logos, and exporting publication or 1200×630 social cards.",
       installCmd: null,
       repoUrl: "https://github.com/asmpro7/byline",
       liveUrl: "https://byline-sepia.vercel.app",
@@ -773,7 +773,7 @@ window.PORTFOLIO_DATA = {
       stars: 5,
       badges: ["Supervised Project", "jamovi Module", "Zenodo DOI"],
       description:
-        "Open-source meta-analysis module for jamovi powered by the R meta package—supporting two-group, single-group, correlation, and precomputed analyses, subgroup/meta-regression, sensitivity & publication-bias diagnostics, and Risk of Bias plots.",
+        "Open-source meta-analysis module for jamovi powered by the R meta package, supporting two-group, single-group, correlation, and precomputed analyses, subgroup/meta-regression, sensitivity & publication-bias diagnostics, and Risk of Bias plots.",
       installCmd: null,
       repoUrl: "https://github.com/MetaJam/MetaJam",
       liveUrl: "https://metajam.pages.dev",
@@ -960,7 +960,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       role: "Clinical Researcher",
-      org: "NEGIDA Corporation — Medical Research Group of Egypt",
+      org: "NEGIDA Corporation · Medical Research Group of Egypt",
       location: "Negida Academy LLC",
       period: "Sep 2024 – Present",
       track: "research",
@@ -1017,31 +1017,31 @@ window.PORTFOLIO_DATA = {
 
   awards: [
     {
-      title: "Speaker — 3rd Foundation Year Conference 2026",
+      title: "Speaker: 3rd Foundation Year Conference 2026",
       venue: "Faculty of Medicine, Mansoura University",
       period: "May 2026",
       description: "Invited conference speaker at Mansoura University."
     },
     {
-      title: "Best Poster Prize — 6th Annual Research Day",
+      title: "Best Poster Prize: 6th Annual Research Day",
       venue: "Mansoura Manchester Research Society",
       period: "Nov 2025",
       description: "Awarded Best Poster Prize for undergraduate clinical research."
     },
     {
-      title: "Poster Presentation — Yerevan Pain Days 2025 & 1st AICPM",
+      title: "Poster Presentation: Yerevan Pain Days 2025 & 1st AICPM",
       venue: "Armenian International Healthcare Expo (1st Armenian International Congress on Pain Medicine)",
       period: "Nov 2025",
       description: "International scientific poster presentation."
     },
     {
-      title: "Speaker — 4th Egyptian Parkinson and Movement Disorders Conference",
+      title: "Speaker: 4th Egyptian Parkinson and Movement Disorders Conference",
       venue: "Speaker Certificate",
       period: "Conference Talk",
       description: "Delivered oral presentation on movement disorders evidence synthesis."
     },
     {
-      title: "DeVoice — National Social Venture Competition & Enpact EIIE 2024",
+      title: "DeVoice: National Social Venture Competition & Enpact EIIE 2024",
       venue: "National Recognition (Egypt)",
       period: "2024",
       description: "Recognized among the best social venture projects in Egypt."
@@ -1096,20 +1096,20 @@ window.PORTFOLIO_DATA = {
   ],
 
   certifications: [
-    "McKinsey.org Forward Program — McKinsey & Company (Dec 2025)",
-    "Introduction to GBD Online Course — IHME (Nov 2025)",
-    "Computational Neuroscience — Neuromatch (Jul 2025)",
-    "Advanced Research School — Mansoura University School of Medicine",
-    "Mendeley Advisor — Elsevier | Mendeley (Apr 2025)",
-    "Systematic Review & Meta-analysis — NEGIDA Corporation (Jan 2025)",
-    "Scientific Writing and Publishing — NEGIDA Corporation (Aug 2024)",
-    "Sample Size Calculation & Biostatistics for Medical Research — NEGIDA Corporation",
-    "Basics of Clinical Research Methods — NEGIDA Corporation (Jul 2024)",
-    "Mastering Evidence-Based Medicine (Cochrane Library) — Wiley (Jun 2024)",
-    "Creative Writing Specialization — Wesleyan University (Apr 2024)",
-    "Cord Stem Cell Separation — Mansoura University",
-    "R Track (R Programming, Intermediate R, Efficient R, S3/R6 OOP, Functions, Tidyverse, dplyr) — DataCamp",
-    "Clinical Examination Series (Respiratory, Abdomen, Vital Signs, Physical Exam, Sterilization) — Incision"
+    "McKinsey.org Forward Program · McKinsey & Company (Dec 2025)",
+    "Introduction to GBD Online Course · IHME (Nov 2025)",
+    "Computational Neuroscience · Neuromatch (Jul 2025)",
+    "Advanced Research School · Mansoura University School of Medicine",
+    "Mendeley Advisor · Elsevier | Mendeley (Apr 2025)",
+    "Systematic Review & Meta-analysis · NEGIDA Corporation (Jan 2025)",
+    "Scientific Writing and Publishing · NEGIDA Corporation (Aug 2024)",
+    "Sample Size Calculation & Biostatistics for Medical Research · NEGIDA Corporation",
+    "Basics of Clinical Research Methods · NEGIDA Corporation (Jul 2024)",
+    "Mastering Evidence-Based Medicine (Cochrane Library) · Wiley (Jun 2024)",
+    "Creative Writing Specialization · Wesleyan University (Apr 2024)",
+    "Cord Stem Cell Separation · Mansoura University",
+    "R Track (R Programming, Intermediate R, Efficient R, S3/R6 OOP, Functions, Tidyverse, dplyr) · DataCamp",
+    "Clinical Examination Series (Respiratory, Abdomen, Vital Signs, Physical Exam, Sterilization) · Incision"
   ],
 
   skills: {
