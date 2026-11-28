@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Publications &amp; Full-Text Papers — Ahmed Abdelmageed</title>
+  <meta name="description" content="Complete publications list for Ahmed Abdelmageed with direct Open Access full-text links (PMC / PDF), DOIs, PMIDs, companion R code, and BibTeX export." />
+  <link rel="canonical" href="https://asmpro7.github.io/papers.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("portfolio-theme");
+        if (!t && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) t = "dark";
+        if (t) document.documentElement.setAttribute("data-theme", t);
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body data-page="papers">
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/images/favicon.svg" alt="" width="34" height="34" />
+        <span>Ahmed Abdelmageed</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="papers.html" class="active">Papers</a>
+        <a href="software.html">Software &amp; Repos</a>
+        <a href="experience.html">Experience &amp; CV</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="theme-toggle">Dark</button>
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="section-kicker">ResearchGate · ORCID 0009-0002-7902-690X · Google Scholar</div>
+        <h1>Publications &amp; Full-Text Papers</h1>
+        <p class="section-desc">
+          Peer-reviewed studies spanning neurology, evidence synthesis, medical education, and population epidemiology. Open-access full-text PDFs and PubMed Central (PMC) links are highlighted first.
+        </p>
+        <div class="identity-links" style="margin-top: 1rem;">
+          <a class="id-pill" href="https://www.researchgate.net/profile/Ahmed-Abdelmageed-5/" target="_blank" rel="noopener">ResearchGate Profile ↗</a>
+          <a class="id-pill" href="https://scholar.google.com/citations?user=tn4N5H8AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar Profile ↗</a>
+          <a class="id-pill" href="https://orcid.org/0009-0002-7902-690X" target="_blank" rel="noopener">ORCID Record ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="border-top: none;">
+      <div class="container">
+        <div class="controls-bar">
+          <div class="filter-group" role="group" aria-label="Filter publications">
+            <button type="button" class="filter-pill active" data-paper-filter="all">All Full Papers</button>
+            <button type="button" class="filter-pill" data-paper-filter="oa">Open Access Full Text</button>
+            <button type="button" class="filter-pill" data-paper-filter="neurology">Neurology</button>
+            <button type="button" class="filter-pill" data-paper-filter="medical-education">Medical Education</button>
+            <button type="button" class="filter-pill" data-paper-filter="epidemiology">Epidemiology</button>
+            <button type="button" class="filter-pill" data-paper-filter="preprint">Preprints</button>
+          </div>
+          <input type="search" id="paper-search" class="search-input" placeholder="Search title, journal, DOI, author..." aria-label="Search publications" />
+        </div>
+
+        <p id="papers-count" class="section-desc" style="margin-bottom: 1rem;"></p>
+        <div class="papers-list" id="papers-list"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <details class="collapsible" open>
+          <summary>
+            <span>Published Conference Abstracts (Neurology, Circulation, JCO, MSJ, Movement Disorders)</span>
+            <span class="badge">7 Abstracts</span>
+          </summary>
+          <div class="papers-list" id="abstracts-list"></div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Ahmed Abdelmageed · <a href="mailto:AhmedElSaeedMassad@gmail.com">AhmedElSaeedMassad@gmail.com</a></div>
+      <div class="paper-actions">
+        <a href="index.html">Home</a>
+        <a href="software.html">Software &amp; Repos</a>
+        <a href="experience.html">Experience &amp; CV</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

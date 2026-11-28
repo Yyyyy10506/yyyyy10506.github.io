@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ahmed Abdelmageed monogram">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#115e59" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)" />
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.5" />
+  <text x="32" y="38" text-anchor="middle" fill="#faf9f6" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="27" letter-spacing="-1">AA</text>
+  <!-- Subtle meta-analysis forest-plot whisker motif at bottom -->
+  <line x1="16" y1="50" x2="48" y2="50" stroke="#99f6e4" stroke-width="2" stroke-linecap="round" opacity="0.85" />
+  <polygon points="32,46 36,50 32,54 28,50" fill="#ffffff" />
+</svg>
