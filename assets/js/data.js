@@ -36,7 +36,7 @@ window.PORTFOLIO_DATA = {
     {
       value: "6+",
       label: "Free Full-Text OA Papers",
-      sub: "5 PMC-indexed + free publisher PDFs"
+      sub: "Direct DOI & open-access publisher PDFs"
     },
     {
       value: "8,600+",
@@ -82,8 +82,7 @@ window.PORTFOLIO_DATA = {
       pages: "9721–9736",
       doi: "10.1007/s00210-025-03932-3",
       pmid: "40067438",
-      pmcid: "PMC12350457",
-      fullTextUrl: "https://europepmc.org/articles/PMC12350457",
+      fullTextUrl: "https://doi.org/10.1007/s00210-025-03932-3",
       pdfUrl: "https://link.springer.com/content/pdf/10.1007/s00210-025-03932-3.pdf",
       kind: "journal-article",
       category: "neurology",
@@ -114,8 +113,7 @@ window.PORTFOLIO_DATA = {
       pages: "4089",
       doi: "10.1038/s41598-026-35125-0",
       pmid: "41605997",
-      pmcid: "PMC12855863",
-      fullTextUrl: "https://europepmc.org/articles/PMC12855863",
+      fullTextUrl: "https://doi.org/10.1038/s41598-026-35125-0",
       pdfUrl: "https://www.nature.com/articles/s41598-026-35125-0.pdf",
       kind: "journal-article",
       category: "medical-education",
@@ -156,8 +154,7 @@ window.PORTFOLIO_DATA = {
       pages: "621",
       doi: "10.1186/s40359-026-04550-1",
       pmid: "42050720",
-      pmcid: "PMC13126970",
-      fullTextUrl: "https://europepmc.org/articles/PMC13126970",
+      fullTextUrl: "https://doi.org/10.1186/s40359-026-04550-1",
       pdfUrl: "https://link.springer.com/content/pdf/10.1186/s40359-026-04550-1.pdf",
       supplementUrl: "https://doi.org/10.6084/m9.figshare.c.8447820",
       kind: "journal-article",
@@ -193,8 +190,7 @@ window.PORTFOLIO_DATA = {
       pages: null,
       doi: "10.1186/s12909-026-10494-2",
       pmid: "42963547",
-      pmcid: "PMC13723094",
-      fullTextUrl: "https://europepmc.org/articles/PMC13723094",
+      fullTextUrl: "https://doi.org/10.1186/s12909-026-10494-2",
       pdfUrl: "https://link.springer.com/content/pdf/10.1186/s12909-026-10494-2.pdf",
       kind: "journal-article",
       category: "medical-education",
@@ -258,8 +254,7 @@ window.PORTFOLIO_DATA = {
       pages: "e92613",
       doi: "10.7759/cureus.92613",
       pmid: "41111773",
-      pmcid: "PMC12535152",
-      fullTextUrl: "https://europepmc.org/articles/PMC12535152",
+      fullTextUrl: "https://doi.org/10.7759/cureus.92613",
       pdfUrl: "https://www.cureus.com/articles/410268-trends-in-the-incidence-of-rare-primary-cardiac-neoplasms-a-surveillance-epidemiology-and-end-results-seer-based-analysis.pdf",
       kind: "journal-article",
       category: "epidemiology",
@@ -291,17 +286,14 @@ window.PORTFOLIO_DATA = {
       pages: null,
       doi: "10.1007/s10459-026-10513-3",
       pmid: "41801596",
-      pmcid: null,
       fullTextUrl: "https://doi.org/10.1007/s10459-026-10513-3",
       pdfUrl: "https://link.springer.com/content/pdf/10.1007/s10459-026-10513-3.pdf",
-      supplementUrl: "https://doi.org/10.5281/zenodo.15042798",
-      companionRepo: "https://github.com/asmpro7/IPAMS-SRMA",
       kind: "journal-article",
       category: "medical-education",
       openAccess: true,
       featured: false,
       citations: 8,
-      methodTag: "Meta-Analysis · Open R Code & Data"
+      methodTag: "Systematic Review & Meta-Analysis"
     },
     {
       id: "alpha-synuclein-mabs-2026",
@@ -712,22 +704,22 @@ window.PORTFOLIO_DATA = {
     {
       id: "ipams-srma",
       name: "IPAMS-SRMA",
-      subtitle: "Open Data & R Code — Impostor Phenomenon Meta-Analysis",
+      subtitle: "Archived R Scripts & Preliminary Meta-Analysis Materials",
       role: "Author",
       category: "research",
       tier: "flagship",
       language: "R",
       license: "MIT / CC BY 4.0",
       stars: 0,
-      badges: ["Reproducible Research", "Zenodo DOI"],
+      badges: ["Archived Materials", "Zenodo DOI"],
       description:
-        "Complete datasets, R scripts (meta, readxl), forest plots, and funnel plots reproducing the Advances in Health Sciences Education systematic review and meta-analysis.",
+        "Preliminary R scripts (meta, readxl), datasets, and plots for an impostor phenomenon meta-analysis in medical students (archived separately; not the final code and data used in the published paper).",
       installCmd: null,
       repoUrl: "https://github.com/asmpro7/IPAMS-SRMA",
       liveUrl: "https://doi.org/10.5281/zenodo.15042798",
       liveLabel: "Zenodo Archive",
       doi: "10.5281/zenodo.15042798",
-      featured: true
+      featured: false
     },
     {
       id: "freqmean",
@@ -747,7 +739,7 @@ window.PORTFOLIO_DATA = {
       liveUrl: "https://asmpro.shinyapps.io/FreqMean/",
       liveLabel: "Launch Shiny App",
       doi: "10.5281/zenodo.17131882",
-      featured: false
+      featured: true
     },
     {
       id: "cssc",

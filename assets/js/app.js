@@ -185,9 +185,6 @@
       badges.push('<span class="badge">Conference Abstract</span>');
     }
 
-    if (p.pmcid) {
-      badges.push(`<span class="badge badge-oa">${escapeHtml(p.pmcid)}</span>`);
-    }
     if (p.roleBadge) {
       badges.push(`<span class="badge badge-pi">${escapeHtml(p.roleBadge)}</span>`);
     }
@@ -204,13 +201,9 @@
         `<a class="btn btn-sm btn-oa" href="${escapeHtml(p.pdfUrl)}" target="_blank" rel="noopener">Full Text PDF ↗</a>`
       );
     }
-    if (p.pmcid && p.fullTextUrl) {
+    if (p.doi) {
       actions.push(
-        `<a class="btn btn-sm btn-secondary" href="${escapeHtml(p.fullTextUrl)}" target="_blank" rel="noopener">Read on PMC ↗</a>`
-      );
-    } else if (p.doi) {
-      actions.push(
-        `<a class="btn btn-sm btn-secondary" href="https://doi.org/${escapeHtml(p.doi)}" target="_blank" rel="noopener">Publisher DOI ↗</a>`
+        `<a class="btn btn-sm btn-secondary" href="https://doi.org/${escapeHtml(p.doi)}" target="_blank" rel="noopener">DOI ↗</a>`
       );
     } else if (p.fullTextUrl) {
       actions.push(
@@ -398,7 +391,7 @@
 
         if (!matchesFilter) return false;
         if (!q) return true;
-        const hay = [p.title, p.journal, p.doi, p.pmcid, ...(p.authors || [])]
+        const hay = [p.title, p.journal, p.doi, ...(p.authors || [])]
           .filter(Boolean)
           .join(" ")
           .toLowerCase();
