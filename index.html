@@ -1,213 +1,311 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ahmed Abdelmageed | Medical Researcher &amp; Statistical Software Developer</title>
-  <meta name="description" content="Portfolio of Ahmed Abdelmageed: Medical researcher at Mansoura University, IHME GBD Collaborator, and developer of CRAN R packages (metagroup, MetaDose), Provenance Zotero plugin, Figora, and Byline." />
-  <link rel="canonical" href="https://asmpro7.github.io/" />
-  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
-
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Ahmed Abdelmageed | Researcher &amp; Developer" />
-  <meta property="og:description" content="Full-text open-access papers in neurology &amp; medical education, CRAN R packages (metagroup, MetaDose), Provenance Zotero plugin, Figora, and Byline." />
-  <meta property="og:url" content="https://asmpro7.github.io/" />
-  <meta property="og:image" content="https://avatars.githubusercontent.com/u/114514662?v=4" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/styles.css" />
-
-  <script>
-    (function () {
-      try {
-        var t = localStorage.getItem("portfolio-theme");
-        if (!t && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
-          t = "dark";
-        }
-        if (t) document.documentElement.setAttribute("data-theme", t);
-      } catch (_) {}
-    })();
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Ahmed Abdelmageed",
-    "alternateName": "Ahmed ElSaeed",
-    "url": "https://asmpro7.github.io/",
-    "email": "mailto:AhmedElSaeedMassad@gmail.com",
-    "image": "https://avatars.githubusercontent.com/u/114514662?v=4",
-    "jobTitle": "Medical Researcher & Software Developer",
-    "affiliation": [
-      { "@type": "Organization", "name": "Mansoura University" },
-      { "@type": "Organization", "name": "Institute for Health Metrics and Evaluation" },
-      { "@type": "Organization", "name": "NEGIDA Corporation" }
-    ],
-    "sameAs": [
-      "https://www.researchgate.net/profile/Ahmed-Abdelmageed-5/",
-      "https://orcid.org/0009-0002-7902-690X",
-      "https://scholar.google.com/citations?user=tn4N5H8AAAAJ&hl=en",
-      "https://github.com/asmpro7",
-      "https://www.linkedin.com/in/asmpro/"
-    ]
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poing-Save-Manager - Save Manager for Game Saves, Backups and Speedrunning</title>
+<meta name="description" content="Poing-Save-Manager is a free save manager for Windows. Back up single game save files or whole folders, restore with undo, use global hotkeys, and share profiles through cloud storage like Google Drive. Dark UI, English and Polish.">
+<meta name="keywords" content="save manager, game saves, backup, cloud storage, google drive, global hotkeys, java, savegame, speedrun, speedrunning, swing, windows, desktop app, undo">
+<meta name="author" content="Poing-Save-Manager">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1f2933">
+<link rel="canonical" href="https://github.com/Yyyyy10506/Poing-Save-Manager">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Poing-Save-Manager - Save Manager for Game Saves, Backups and Speedrunning">
+<meta property="og:description" content="Back up single game save files or whole folders, restore with undo, use global hotkeys, and share profiles through cloud storage. Windows, Java 11+, dark UI, English and Polish.">
+<meta property="og:url" content="https://github.com/Yyyyy10506/Poing-Save-Manager/releases">
+<meta property="og:site_name" content="Poing-Save-Manager">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Poing-Save-Manager - Save Manager for Game Saves, Backups and Speedrunning">
+<meta name="twitter:description" content="A simple save manager for Windows. Back up game saves, restore with undo, use global hotkeys, and sync profiles with cloud storage.">
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #f6f8fb;
+    color: #22303f;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
   }
-  </script>
+  .wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 32px 20px 72px 20px;
+  }
+  header.hero {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 40px 32px;
+    box-shadow: 0 10px 30px rgba(31, 41, 51, 0.08);
+    border: 1px solid #e6ebf2;
+    margin-bottom: 40px;
+  }
+  h1 {
+    font-size: 2.15rem;
+    line-height: 1.25;
+    margin: 0 0 18px 0;
+    letter-spacing: -0.4px;
+    color: #16202b;
+  }
+  h2 {
+    font-size: 1.5rem;
+    margin: 48px 0 16px 0;
+    color: #16202b;
+    letter-spacing: -0.2px;
+    border-bottom: 2px solid #e6ebf2;
+    padding-bottom: 10px;
+  }
+  h3 {
+    font-size: 1.12rem;
+    margin: 28px 0 8px 0;
+    color: #16202b;
+  }
+  p { margin: 0 0 16px 0; }
+  a { color: #2563eb; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  ul, ol { margin: 0 0 18px 0; padding-left: 24px; }
+  li { margin-bottom: 10px; }
+  .lede {
+    font-size: 1.12rem;
+    color: #41505f;
+    margin-bottom: 28px;
+  }
+  .btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #6d28d9 0%, #db2777 100%);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.05rem;
+    padding: 16px 34px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(109, 40, 217, 0.28);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(109, 40, 217, 0.36);
+    text-decoration: none;
+    color: #ffffff;
+  }
+  .btn-row { margin: 24px 0 8px 0; }
+  .note {
+    font-size: 0.93rem;
+    color: #5b6b7c;
+  }
+  .card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 26px 28px;
+    border: 1px solid #e6ebf2;
+    box-shadow: 0 6px 18px rgba(31, 41, 51, 0.06);
+    margin-bottom: 22px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 10px;
+  }
+  .grid .card { margin-bottom: 0; }
+  .grid h3 { margin-top: 0; }
+  .steps {
+    counter-reset: step;
+    list-style: none;
+    padding-left: 0;
+  }
+  .steps li {
+    position: relative;
+    padding-left: 52px;
+    margin-bottom: 20px;
+  }
+  .steps li::before {
+    counter-increment: step;
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 2px;
+    width: 34px;
+    height: 34px;
+    background: #eef2f8;
+    color: #2563eb;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.95rem;
+  }
+  .callout {
+    background: #eef4ff;
+    border-left: 4px solid #2563eb;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin: 22px 0;
+  }
+  .callout p:last-child { margin-bottom: 0; }
+  code {
+    background: #eef2f8;
+    padding: 2px 6px;
+    border-radius: 5px;
+    font-size: 0.92em;
+    font-family: Consolas, "Courier New", monospace;
+  }
+  footer.site-footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid #e6ebf2;
+    font-size: 0.9rem;
+    color: #6a7a8b;
+  }
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    h1 { font-size: 1.6rem; }
+    h2 { font-size: 1.28rem; }
+    header.hero { padding: 28px 20px; }
+    .wrapper { padding: 20px 14px 56px 14px; }
+    .btn { display: block; text-align: center; padding: 15px 18px; }
+  }
+</style>
 </head>
-<body data-page="home">
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">
-        <img class="brand-logo" src="assets/images/favicon.svg" alt="" width="34" height="34" />
-        <span>Ahmed Abdelmageed</span>
-      </a>
+<body>
+<div class="wrapper">
 
-      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
-        <a href="index.html" class="active">Home</a>
-        <a href="papers.html">Papers</a>
-        <a href="software.html">Software &amp; Repos</a>
-        <a href="experience.html">Experience &amp; CV</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
-      <div class="nav-actions">
-        <button type="button" class="icon-btn" id="theme-toggle">Dark</button>
-        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
-      </div>
+  <header class="hero">
+    <h1>💾 Poing-Save-Manager - Never Lose Your Game Progress</h1>
+    <p class="lede">A friendly save manager for Windows that copies, protects and restores your game saves — single files or whole folders — so a crashed run, a corrupted file or a wrong click never costs you hours of play.</p>
+    <div class="btn-row">
+      <a class="btn" href="https://github.com/Yyyyy10506/Poing-Save-Manager/releases">⬇️ Visit this link to download the application</a>
     </div>
+    <p class="note">Windows • Java 11 or newer • English &amp; Polish • Dark UI</p>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <div class="eyebrow">Medical Researcher · Data Analyst · Python &amp; R Developer</div>
-          <h1>Ahmed Abdelmageed</h1>
-          <p class="hero-lead">
-            MBBS candidate at <strong>Mansoura University</strong>, <strong>IHME GBD Collaborator</strong>, and <strong>Clinical Researcher at Negida Corporation</strong>. I conduct evidence synthesis in neurology and medical education, and build open-source R packages (<code>metagroup</code>, <code>MetaDose</code>), a Zotero plugin (<code>Provenance</code>), and research tools.
-          </p>
+  <h2>🎯 What Poing-Save-Manager Does</h2>
+  <p>Most games keep your progress in one small file, or in a folder full of files. If that file gets overwritten, corrupted, or deleted, your progress is gone. Poing-Save-Manager gives you a simple safety net: it copies your saves to a place you choose, keeps a history of those copies, and lets you put them back whenever you need to.</p>
+  <p>It works with <strong>single save files</strong> and with <strong>whole folders</strong>, which means it fits almost any game — from small indie titles that store one text file, to big games that keep dozens of save slots in a directory.</p>
+  <p>Because it is built for people who play a lot, it also comes with <strong>global hotkeys</strong> so you can back up or restore without leaving your game, an <strong>undo</strong> button for when you restore the wrong thing, and support for <strong>shared profiles in cloud storage</strong> so your saves follow you between computers.</p>
 
-          <div class="hero-cta">
-            <a class="btn btn-primary" href="#full-text-papers">Read Full-Text Papers</a>
-            <a class="btn btn-secondary" href="#main-repos">Explore Main Repos</a>
-            <a class="btn btn-secondary" href="mailto:AhmedElSaeedMassad@gmail.com">Email Me</a>
-          </div>
+  <h2>✨ Key Features</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>📁 Single Files or Whole Folders</h3>
+      <p>Point it at one save file or at an entire save folder. Both work the same way, and both are handled with a single click.</p>
+    </div>
+    <div class="card">
+      <h3>⌨️ Global Hotkeys</h3>
+      <p>Back up or restore while your game is still on screen. No alt-tabbing, no menu hunting.</p>
+    </div>
+    <div class="card">
+      <h3>↩️ Undo</h3>
+      <p>Restored the wrong copy? Undo puts things back the way they were, so a mistake is never permanent.</p>
+    </div>
+    <div class="card">
+      <h3>☁️ Shared Profiles via Cloud Storage</h3>
+      <p>Keep your save profiles inside a synced folder — Google Drive and similar services — and share them across your machines.</p>
+    </div>
+    <div class="card">
+      <h3>🌙 Dark UI</h3>
+      <p>A calm dark interface that is easy on the eyes during long sessions and late nights.</p>
+    </div>
+    <div class="card">
+      <h3>🇬🇧🇵🇱 English &amp; Polish</h3>
+      <p>Switch between English and Polish at any time in the settings.</p>
+    </div>
+  </div>
 
-          <div class="identity-links" aria-label="Verified external profiles">
-            <a class="id-pill" href="https://www.researchgate.net/profile/Ahmed-Abdelmageed-5/" target="_blank" rel="noopener">ResearchGate ↗</a>
-            <a class="id-pill" href="https://scholar.google.com/citations?user=tn4N5H8AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar ↗</a>
-            <a class="id-pill" href="https://orcid.org/0009-0002-7902-690X" target="_blank" rel="noopener">ORCID 0009-0002-7902-690X ↗</a>
-            <a class="id-pill" href="https://github.com/asmpro7" target="_blank" rel="noopener">GitHub @asmpro7 ↗</a>
-            <a class="id-pill" href="https://www.linkedin.com/in/asmpro/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          </div>
-        </div>
+  <h2>🚀 Getting Started</h2>
+  <p>You do not need to know anything about programming to use this app. You only need Windows and a working internet connection for the download.</p>
+  <ol class="steps">
+    <li>
+      <strong>Download the application.</strong><br>
+      Visit this link to download the application: <a href="https://github.com/Yyyyy10506/Poing-Save-Manager/releases">https://github.com/Yyyyy10506/Poing-Save-Manager/releases</a>
+    </li>
+    <li>
+      <strong>Make sure Java is on your computer.</strong><br>
+      Poing-Save-Manager runs on Java 11 or newer. If you already have Java installed, you are ready to go.
+    </li>
+    <li>
+      <strong>Put the app somewhere permanent.</strong><br>
+      Move the downloaded application into a folder you will keep, such as a dedicated folder in your Documents or on your desktop. Avoid running it straight out of your Downloads folder, since it is easy to clean out by accident.
+    </li>
+    <li>
+      <strong>Start the app.</strong><br>
+      Double-click the application. The dark main window will appear.
+    </li>
+    <li>
+      <strong>Add your first game.</strong><br>
+      Choose a game, then point Poing-Save-Manager at the save file or save folder that game uses. Give the entry a name you will recognise.
+    </li>
+    <li>
+      <strong>Take your first backup.</strong><br>
+      Click the backup button — or press your chosen global hotkey — and your save is copied to safety. From this moment on, you can always come back to this copy.
+    </li>
+  </ol>
 
-        <aside class="avatar-card">
-          <img class="avatar-img" src="https://avatars.githubusercontent.com/u/114514662?v=4" alt="Portrait of Ahmed Abdelmageed" width="196" height="196" />
-          <div class="avatar-caption">El Mansoura, Egypt · MBBS ’27</div>
-        </aside>
-      </div>
-    </section>
+  <div class="callout">
+    <p><strong>A quick tip:</strong> take one backup before you start a long session and one after you finish. Two backups a day is enough to protect weeks of progress.</p>
+  </div>
 
-    <section class="metrics-section" aria-label="Key metrics">
-      <div class="container">
-        <div class="metrics-grid" id="home-metrics"></div>
-      </div>
-    </section>
+  <h2>🕹️ Everyday Use</h2>
+  <h3>Backing up</h3>
+  <p>Select the game you are playing and press backup. Poing-Save-Manager copies the current save into your backup location and adds a timestamped entry to the list, so you can see exactly when each copy was made.</p>
+  <h3>Restoring</h3>
+  <p>Pick the copy you want from the list and press restore. The app puts that copy back where the game expects it. If you change your mind, press undo and the previous state returns.</p>
+  <h3>Working with hotkeys</h3>
+  <p>Global hotkeys work even when the app is not the active window. That means you can bind a key combination, play your game full screen, and press the hotkey at the moment you want a snapshot — perfect for a boss fight you do not want to repeat.</p>
+  <h3>Sharing profiles with cloud storage</h3>
+  <p>Keep your backup folder inside a synced cloud folder. The service you use handles the upload, and Poing-Save-Manager simply reads and writes files in that folder. On a second computer, point the app at the same synced folder and your profiles are there.</p>
 
-    <section class="section" id="full-text-papers">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="section-kicker">Open-Access Publications</div>
-            <h2 class="section-title">Featured Full-Text Papers</h2>
-            <p class="section-desc">
-              Peer-reviewed articles with direct DOI links and immediate free Open Access full-text PDFs.
-            </p>
-          </div>
-          <a class="btn btn-secondary" href="papers.html">View All 19 Publications &amp; Abstracts →</a>
-        </div>
+  <h2>🏁 Built With Speedrunning in Mind</h2>
+  <p>If you practice a game, you know the pain of a run that starts badly or a route that needs a fresh save. Poing-Save-Manager lets you keep a clean starting save and a set of practice saves, restore any of them in seconds, and keep practising without rebuilding your setup by hand every time. The global hotkeys make it especially useful when you are running the game in full screen.</p>
 
-        <div class="papers-list" id="home-featured-papers"></div>
-      </div>
-    </section>
+  <h2>🖥️ Requirements</h2>
+  <ul>
+    <li><strong>Operating system:</strong> Windows.</li>
+    <li><strong>Java:</strong> Java 11 or newer.</li>
+    <li><strong>Disk space:</strong> a small amount for the app plus room for your backup copies. Backups of save files are usually a few megabytes at most.</li>
+    <li><strong>Optional:</strong> a cloud storage account if you want to share profiles between computers.</li>
+  </ul>
 
-    <section class="section" id="main-repos">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="section-kicker">Statistical Software &amp; Research Engineering</div>
-            <h2 class="section-title">Main Repositories &amp; Open-Source Tools</h2>
-            <p class="section-desc">
-              CRAN R packages, a Zotero citation-checking plugin, a manuscript figure composer, and scholarly web utilities built to accelerate clinical research.
-            </p>
-          </div>
-          <a class="btn btn-secondary" href="software.html">Browse All Software &amp; Plugins →</a>
-        </div>
+  <h2>⬇️ Download &amp; Setup</h2>
+  <p>All releases are published on the official releases page. Visit this link to download the application:</p>
+  <div class="btn-row">
+    <a class="btn" href="https://github.com/Yyyyy10506/Poing-Save-Manager/releases">⬇️ Visit this link to download the application</a>
+  </div>
+  <p class="note">Always download from the official page above so you get the newest version with the latest fixes.</p>
 
-        <div class="repos-grid" id="home-featured-repos"></div>
-      </div>
-    </section>
+  <h2>🧩 Troubleshooting</h2>
+  <h3>The app does not start</h3>
+  <p>This is almost always a Java issue. Confirm that Java 11 or newer is installed, then try starting the app again.</p>
+  <h3>The app starts but my game is not listed</h3>
+  <p>Poing-Save-Manager does not need to recognise your game. Add a new entry manually and point it at the game's save file or save folder — that is all it needs to protect your progress.</p>
+  <h3>My backup list is empty after moving to another computer</h3>
+  <p>Check that the backup folder is still pointed at the right place, and that your cloud folder finished syncing before you opened the app.</p>
+  <h3>My hotkey does nothing</h3>
+  <p>Another program may already be using the same key combination. Choose a different combination in the settings.</p>
 
-    <section class="section" id="highlights">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="section-kicker">Academic &amp; Leadership Track</div>
-            <h2 class="section-title">Research Roles, Ventures &amp; Recognition</h2>
-          </div>
-          <a class="btn btn-secondary" href="experience.html">Full Experience, Education &amp; CV →</a>
-        </div>
+  <h2>❓ Frequently Asked Questions</h2>
+  <h3>Do I need to be online to use it?</h3>
+  <p>No. Backing up and restoring work entirely on your own computer. An internet connection is only needed for downloading the app and for cloud sync.</p>
+  <h3>Will it change my game's files on its own?</h3>
+  <p>No. Poing-Save-Manager only copies files when you ask it to back up, and only writes when you ask it to restore.</p>
+  <h3>Can I use it for several games at once?</h3>
+  <p>Yes. Add each game as its own entry, each with its own save location and its own backup history.</p>
+  <h3>Does it work with folders as well as single files?</h3>
+  <p>Yes. Both single save files and whole save folders are supported.</p>
+  <h3>Can I change the language?</h3>
+  <p>Yes. English and Polish are both available, and you can switch at any time.</p>
 
-        <div class="two-col">
-          <div>
-            <h3 class="repo-subtitle" style="margin-bottom: 0.75rem;">Research &amp; Leadership</h3>
-            <div class="timeline" id="home-experience"></div>
-          </div>
-          <div>
-            <h3 class="repo-subtitle" style="margin-bottom: 0.75rem;">Honors, Awards &amp; Talks</h3>
-            <div class="timeline" id="home-awards"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="contact-box">
-          <div>
-            <div class="section-kicker">Get in Touch</div>
-            <h2 class="section-title">Research Collaborations &amp; Software Inquiries</h2>
-            <p class="section-desc">
-              Open to systematic review collaborations, statistical software partnerships, and clinical data science opportunities.
-            </p>
-          </div>
-          <div class="paper-actions">
-            <a class="btn btn-primary" href="mailto:AhmedElSaeedMassad@gmail.com">AhmedElSaeedMassad@gmail.com</a>
-            <button type="button" class="btn btn-secondary" data-copy-email>Copy Email</button>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
+  <h2>🔧 Built For Windows With Java</h2>
+  <p>Poing-Save-Manager is a desktop application written in Java and built with Swing, which keeps it lightweight and familiar on Windows. Its focus is narrow on purpose: manage saves, back them up, restore them, and stay out of the way while you play.</p>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>© 2026 Ahmed Abdelmageed · Mansoura, Egypt · Hosted on GitHub Pages</div>
-      <div class="paper-actions">
-        <a href="https://www.researchgate.net/profile/Ahmed-Abdelmageed-5/" target="_blank" rel="noopener">ResearchGate</a>
-        <a href="https://orcid.org/0009-0002-7902-690X" target="_blank" rel="noopener">ORCID</a>
-        <a href="https://scholar.google.com/citations?user=tn4N5H8AAAAJ&hl=en" target="_blank" rel="noopener">Scholar</a>
-        <a href="https://github.com/asmpro7" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/asmpro/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="mailto:AhmedElSaeedMassad@gmail.com">Email</a>
-      </div>
-    </div>
+    <p>Poing-Save-Manager — save manager for game saves. Windows, Java 11+. Dark UI, English and Polish. Release downloads: <a href="https://github.com/Yyyyy10506/Poing-Save-Manager/releases">https://github.com/Yyyyy10506/Poing-Save-Manager/releases</a></p>
   </footer>
 
-  <script src="assets/js/data.js"></script>
-  <script src="assets/js/app.js"></script>
+</div>
 </body>
 </html>
