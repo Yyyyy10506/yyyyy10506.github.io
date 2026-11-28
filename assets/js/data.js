@@ -34,9 +34,9 @@ window.PORTFOLIO_DATA = {
 
   metrics: [
     {
-      value: "6+",
-      label: "Free Full-Text OA Papers",
-      sub: "Direct DOI & open-access publisher PDFs"
+      value: "19",
+      label: "Publications",
+      sub: "12 full papers & preprints · 7 abstracts"
     },
     {
       value: "8,600+",
@@ -44,14 +44,14 @@ window.PORTFOLIO_DATA = {
       sub: "metagroup (6,430) & MetaDose (2,177)"
     },
     {
-      value: "1,700+",
-      label: "ResearchGate Reads",
-      sub: "11 full journal papers · 52+ citations"
+      value: "51",
+      label: "Citations",
+      sub: "Google Scholar"
     },
     {
-      value: "IHME & Negida",
-      label: "Research Collaborations",
-      sub: "GBD Collaborator · Clinical Researcher"
+      value: "4",
+      label: "h-index",
+      sub: "Google Scholar"
     }
   ],
 
